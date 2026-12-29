@@ -4,6 +4,7 @@ const qrcode = require("qrcode-terminal");
 
 const client = new Client({
   authStrategy: new LocalAuth(), // remembers your login
+  puppeteer: { executablePath: "/usr/bin/google-chrome-stable" }, // use installed Chrome
 });
 
 client.on("qr", (qr) => {
